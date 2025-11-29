@@ -6,7 +6,7 @@ Stack.__len = function(self)
     return #self._data
 end
 
-function Stack:new()
+function Stack.new()
     local newStack = setmetatable({}, Stack)
     newStack._data = {}
     return newStack
